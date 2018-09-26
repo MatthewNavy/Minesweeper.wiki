@@ -1,0 +1,1 @@
+This is just to give context to this project. This was done as a competition entry for SoHacks4, a 24-hour coding competition for high school students. This code was not meant to be super readable nor efficient.
